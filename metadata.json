@@ -1,0 +1,6 @@
+{
+  "name": "Phòng Học Ngữ Văn Thông Minh",
+  "description": "Nền tảng học và sáng tác ngữ văn thích ứng ứng dụng công nghệ trí tuệ ảo Socratic và hệ quản trị cơ sở dữ liệu Supabase",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
